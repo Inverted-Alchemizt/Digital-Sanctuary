@@ -1,5 +1,5 @@
 window.STATE_DATA = {
-  "last_updated": "2026-11-30T07:48:34+05:30",
+  "last_updated": "2026-11-30T17:25:11+05:30",
   "jobs": [
     {
       "id": "009c2afeb93a",
