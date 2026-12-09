@@ -1,4 +1,4 @@
 window.CENTRAL_DATA = {
-  "last_updated": "2026-12-08T19:16:42+05:30",
+  "last_updated": "2026-12-09T05:56:17+05:30",
   "jobs": []
 };
