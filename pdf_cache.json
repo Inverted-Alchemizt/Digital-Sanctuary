@@ -2806,7 +2806,7 @@
     }
   },
   "17a0ab510b8ba371fa208a812de88d2d": {
-    "timestamp": "2026-12-17T15:40:46.922872+00:00",
+    "timestamp": "2026-12-18T20:06:00.673131+00:00",
     "result": {
       "is_teaching_job": false,
       "score": 15,
@@ -3328,7 +3328,7 @@
     }
   },
   "fc8c6abefe95d1ce45b12d2a5983cf32": {
-    "timestamp": "2026-12-17T15:41:03.804966+00:00",
+    "timestamp": "2026-12-18T20:06:12.352883+00:00",
     "result": {
       "is_teaching_job": false,
       "score": 17,
@@ -3425,7 +3425,7 @@
     }
   },
   "d51cd99ff6663ecbeaf3cb2562b26400": {
-    "timestamp": "2026-12-17T15:41:01.017035+00:00",
+    "timestamp": "2026-12-18T20:06:10.484736+00:00",
     "result": {
       "is_teaching_job": false,
       "score": 17,
@@ -3474,7 +3474,7 @@
     }
   },
   "18c37a3999119a3d55efb30d279d56db": {
-    "timestamp": "2026-12-17T15:40:59.184209+00:00",
+    "timestamp": "2026-12-18T20:06:08.680625+00:00",
     "result": {
       "is_teaching_job": true,
       "score": 47,
@@ -3482,13 +3482,13 @@
       "text": "Date:  10.09.2026 \n \nNOTICE \n \nTier-II Recruitment Examination Results for EMRS \n \nNESTS notified for recruitment of teaching and non-teaching posts through ESSE- \n2025. Tier-II examination of ESSE 2025 was conducted by CBSE in March 2026. \n \nCBSE has finalized the result of Tier-II examination for the following posts: \n \n1. PGT Commerce \n2. TGT Maths \n3. Lab Attendant \n \nCandidates, who had appeared for Tier-II examination of ESSE-2025 for the above-\nmentioned post, can view their Tier-II examination Marks and shortlisting status for \nthe next stage of document verification, using their login credentials (registration \nnumber and password) on the link given below:  \n \nhttps://examinationservices.nic.in/recsys2025/root/Home.aspx?enc=Ei4cajBkK1gZSf\ngr53ImFZ5JDNNIP7I8JbNwGOl976uPeIvr9X7G7iVESmo7y1L6 \n \nThe schedule of document verification will be notified subsequently on NESTS \nwebsite (https://nests.tribal.gov.in/) \n \nResults for the remaining posts are also being finalized and will continue to be declared \nin phases. Candidates are advised to regularly visit the website of CBSE and NESTS \nand their application login for further updates relating to the recruitment process. \n",
       "distinct_high_keywords": [
         "lab attendant",
-        "pgt",
-        "tgt"
+        "tgt",
+        "pgt"
       ]
     }
   },
   "cbacee348f4b5c2b8ec7954aa6246012": {
-    "timestamp": "2026-12-17T15:40:46.635273+00:00",
+    "timestamp": "2026-12-18T20:05:56.898491+00:00",
     "result": {
       "is_teaching_job": false,
       "score": 15,
@@ -3515,20 +3515,20 @@
     }
   },
   "b72d06c87b0221bdf991d21bc681ca7f": {
-    "timestamp": "2026-12-17T15:40:57.251411+00:00",
+    "timestamp": "2026-12-18T20:06:06.610747+00:00",
     "result": {
       "is_teaching_job": true,
       "score": 32,
       "method_used": "direct_text",
       "text": "Date:  15.09.2026 \n \nNOTICE \n \nTier-II Recruitment Examination Results for EMRS \n \nNESTS notified for recruitment of teaching and non-teaching posts through ESSE- \n2025. Tier-II examination of ESSE 2025 was conducted by CBSE in March 2026. \n \nCBSE has finalized the result of Tier-II examination for the following posts: \n \n1. PGT Chemistry \n2. TGT Librarian \n \nCandidates, who had appeared for Tier-II examination of ESSE-2025 for the above-\nmentioned post, can view their Tier-II examination Marks and shortlisting status for \nthe next stage of document verification, using their login credentials (registration \nnumber and password) on the link given below:  \n \nhttps://examinationservices.nic.in/recsys2025/root/Home.aspx?enc=Ei4cajBkK1gZSf\ngr53ImFZ5JDNNIP7I8JbNwGOl976uPeIvr9X7G7iVESmo7y1L6 \n \nThe schedule of document verification will be notified subsequently on NESTS \nwebsite (https://nests.tribal.gov.in/) \n \nResults for the remaining posts are also being finalized and will continue to be declared \nin phases. Candidates are advised to regularly visit the website of CBSE and NESTS \nand their application login for further updates relating to the recruitment process. \n",
       "distinct_high_keywords": [
-        "pgt",
-        "tgt"
+        "tgt",
+        "pgt"
       ]
     }
   },
   "28fd3b82a745a5269cbb7b7076345926": {
-    "timestamp": "2026-12-17T15:40:55.071773+00:00",
+    "timestamp": "2026-12-18T20:06:04.590188+00:00",
     "result": {
       "is_teaching_job": false,
       "score": 17,
@@ -3554,7 +3554,7 @@
     }
   },
   "efbd31172f2338730b85b03f396f5910": {
-    "timestamp": "2026-12-17T15:40:50.893943+00:00",
+    "timestamp": "2026-12-18T20:06:01.049465+00:00",
     "result": {
       "is_teaching_job": false,
       "score": 17,
@@ -3566,7 +3566,7 @@
     }
   },
   "7454f7bc949c6e53db1b0d3f70706dbf": {
-    "timestamp": "2026-12-17T15:40:53.018510+00:00",
+    "timestamp": "2026-12-18T20:06:02.722571+00:00",
     "result": {
       "is_teaching_job": false,
       "score": 17,
@@ -3578,7 +3578,7 @@
     }
   },
   "2c44be22e98895c5fe0c3d3aa6b41931": {
-    "timestamp": "2026-12-17T15:40:48.936239+00:00",
+    "timestamp": "2026-12-18T20:05:59.254338+00:00",
     "result": {
       "is_teaching_job": false,
       "score": 17,
@@ -3603,7 +3603,7 @@
     }
   },
   "09a4a9f4dadd2901fb842a2f7e16c8b0": {
-    "timestamp": "2026-12-17T15:40:47.001286+00:00",
+    "timestamp": "2026-12-18T20:05:57.403168+00:00",
     "result": {
       "is_teaching_job": false,
       "score": 17,
@@ -3647,7 +3647,7 @@
     }
   },
   "2041fc775284c1a36f50adb030998a27": {
-    "timestamp": "2026-12-17T15:40:44.935072+00:00",
+    "timestamp": "2026-12-18T20:05:55.406746+00:00",
     "result": {
       "is_teaching_job": false,
       "score": 17,
@@ -3659,7 +3659,7 @@
     }
   },
   "a5dcefaeb9be2b468d1fd30dd1d88c0a": {
-    "timestamp": "2026-12-17T15:40:42.861579+00:00",
+    "timestamp": "2026-12-18T20:05:53.540987+00:00",
     "result": {
       "is_teaching_job": false,
       "score": 17,
